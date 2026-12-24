@@ -14,6 +14,7 @@ jobs:
           distribution: 'temurin'
           java-version: '17'
       - run: chmod +x gradlew
+      - run: cp gradle.properties.ci gradle.properties 
       - run: ./gradlew :app:assembleDebug
       - uses: actions/upload-artifact@v4
         with:
